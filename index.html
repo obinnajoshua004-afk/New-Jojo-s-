@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JoJo Prizefighter — Simple Web Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>JoJo Prizefighter — Demo</h1>
+
+  <div id="menu">
+    <h2>Choose Your Fighter</h2>
+    <div id="chars" class="chars"></div>
+    <button id="startBtn" disabled>Start Fight</button>
+  </div>
+
+  <div id="game" class="hidden">
+    <div id="hud">
+      <div class="playerBox">
+        <div id="playerName" class="name">Player</div>
+        <div class="bar">
+          <div id="playerHealth" class="health" style="width:100%"></div>
+        </div>
+      </div>
+      <div class="playerBox">
+        <div id="enemyName" class="name">Enemy</div>
+        <div class="bar">
+          <div id="enemyHealth" class="health" style="width:100%"></div>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="stage" width="800" height="360"></canvas>
+
+    <div id="controls">
+      <button id="attackBtn">Attack</button>
+      <button id="heavyBtn">Heavy</button>
+      <button id="blockBtn">Block</button>
+      <button id="standBtn">Stand Ability</button>
+    </div>
+
+    <div id="log" class="log"></div>
+    <button id="backBtn">Back to Menu</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
